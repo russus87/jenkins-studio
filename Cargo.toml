@@ -1,0 +1,7 @@
+# Workspace Cargo di Jenkins Studio: la logica (core) e l'app desktop (src-tauri).
+# Stessa struttura di GlyphBox: il "core" e' Rust puro e non dipende da Tauri,
+# cosi' parsing pipeline, motore cron, diff e simulatore restano riutilizzabili
+# (anche da una CLI o un server) e si testano da soli.
+[workspace]
+members = ["core", "src-tauri"]
+resolver = "2"

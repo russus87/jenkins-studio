@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Jenkins Studio
+Comment=IDE visuale per pipeline Jenkins: grafo, cron, trigger, build, artifact, diff
+Exec=jenkins-studio
+Icon=jenkins-studio
+Terminal=false
+Categories=Development;IDE;Utility;
+Keywords=jenkins;ci;pipeline;cron;build;artifact;devops;
